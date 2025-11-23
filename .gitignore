@@ -1,0 +1,36 @@
+# Maven
+/target/
+.mvn/repository/
+
+# Eclipse, IntelliJ, VS Code
+/.idea/
+*.iml
+*.ipr
+*.iws
+/.vscode/
+/.settings/
+/out/
+/bin/
+
+# Compiled class files
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary files
+*.log
+tmp/
+*.tmp
+
+# Maven wrapper
+mvnw
+mvnw.cmd
+
+# Environment / local overrides
+.env
+application-*.properties
+
+# Editor swap files
+*.swp
